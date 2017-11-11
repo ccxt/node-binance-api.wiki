@@ -1,0 +1,1 @@
+All WebSockets will now reconnect automatically. No extra code is required
