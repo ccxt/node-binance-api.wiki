@@ -1,1 +1,4 @@
-Welcome to the node-binance-api wiki!
+Welcome to the Wiki!
+
+[WebSocket Reconnect](https://github.com/jaggedsoft/node-binance-api/wiki/WebSocket-Reconnect)
+[Converting Depth Data to Array](https://github.com/jaggedsoft/node-binance-api/wiki/Converting-Depth-Data-to-Array)
